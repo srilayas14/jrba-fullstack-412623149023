@@ -1,0 +1,24 @@
+# Aadukalam Sports Arena – Project Report
+
+## 1. Project Summary
+Aadukalam Sports Arena is a web-based sports ground booking application developed using Python Flask, SQLite, HTML, CSS and JavaScript. It allows users to view available courts, check booking slots, calculate booking prices and manage their reservations. The application provides a simple interface for customers and staff.
+
+## 2. Database Design
+SQLite is used to store application data. The database contains tables for users, courts and bookings. Relationships between these tables help maintain customer details, court information and booking records. SQL queries are used to retrieve and manage the data.
+
+## 3. Login and Security
+The application provides user registration, login and logout features. Role-based access control is implemented for customers, staff and administrators. Passwords are securely handled, and input validation helps prevent invalid requests. Environment variables are used to manage sensitive configuration values.
+
+## 4. Deployment
+The application is deployed on Render using Gunicorn as the production server. The source code is maintained in a public GitHub repository. GitHub Actions is configured to run automated Python and JavaScript tests whenever code is pushed or a pull request is created.
+
+Live Website: https://aadukalam-sports-arena-yvz8.onrender.com/
+
+## 5. Bug Fix Summary
+Six important bugs were identified and fixed. These included quote API validation, incorrect total display, peak-hour calculation, last booking slot validation, GST rounding and date display. The date calculation was updated to use the Asia/Kolkata timezone. The project includes automated tests to verify the corrected behaviour.
+
+## 6. Next Improvements
+Future improvements may include online payment integration, booking confirmation notifications, improved mobile responsiveness, advanced reports and a better user dashboard.
+
+## 7. AI Use Declaration
+AI tools were used as learning and development support for understanding requirements, database design, coding, debugging and testing. I reviewed the suggested code, made changes where needed and tested the application. AI was used as an assistance tool throughout the project.
