@@ -1,17 +1,3 @@
-
-import pytest
-import app as app_module
-
-
-@pytest.fixture
-def client():
-    app_module.app.config["TESTING"] = True
-    app_module.app.config["DATABASE_PATH"] = ":memory:"
-
-    with app_module.app.test_client() as client:
-        yield client
-
-
 def test_health(client):
     response = client.get("/api/health")
     assert response.status_code == 200
