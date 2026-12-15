@@ -1,0 +1,122 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+    color: #222;
+}
+
+header {
+    background: #173b57;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+main {
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 15px;
+}
+
+section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px #ddd;
+}
+
+h2 {
+    color: #173b57;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    background: #176b45;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    margin-top: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #105235;
+}
+
+button:disabled {
+    background: #999;
+    cursor: not-allowed;
+}
+
+#slots {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 12px;
+}
+
+#slots button.available {
+    background: #176b45;
+}
+
+#slots button.booked {
+    background: #b83b3b;
+}
+
+#message {
+    font-weight: bold;
+    color: #173b57;
+}
+
+#user-info {
+    margin-top: 10px;
+}
+
+#my-bookings li {
+    margin-bottom: 12px;
+}
+
+.cancel-btn {
+    background: #b83b3b;
+    margin-left: 8px;
+}
+
+@media (max-width: 390px) {
+    main {
+        padding: 10px;
+    }
+
+    section {
+        padding: 14px;
+    }
+
+    #slots {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    button {
+        max-width: 100%;
+    }
+}

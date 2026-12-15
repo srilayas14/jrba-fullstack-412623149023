@@ -1,0 +1,13 @@
+.env
+
+*.db
+
+.venv/
+
+__pycache__/
+*.pyc
+
+cookies.txt
+
+staff.txt 
+app_task1_backup.py*
