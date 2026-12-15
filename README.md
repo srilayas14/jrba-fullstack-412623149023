@@ -1,3 +1,8 @@
+## Live Website
+https://aadukalam-sports-arena-yvz8.onrender.com/
+
+## Live API Health
+https://aadukalam-sports-arena-yvz8.onrender.com/api/health
 # Aadukalam Sports Arena
 
 ## Project Summary
