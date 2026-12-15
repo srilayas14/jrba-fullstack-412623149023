@@ -62,3 +62,12 @@ def test_quote_invalid_date(client):
         "/api/quote?court_id=1&date=2026-02-30&start_hour=18&hours=1"
     )
     assert response.status_code == 400
+
+def test_quote_weekend_surcharge(client):
+    response = client.get(
+        "/api/quote?court_id=1&date=2026-12-12&start_hour=18&hours=1"
+    )
+    assert response.status_code == 200
+    assert response.json["subtotal"] == 1600
+    assert response.json["gst"] == 288
+    assert response.json["total"] == 1888
